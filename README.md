@@ -63,3 +63,7 @@ There is nothing to install.
 | `index.html` | The whole site: page, styles and code |
 | `ph/` | Player photos |
 | `screenshots/` | Pictures used in this README |
+
+## Made by
+
+[tegnoorkaur08-dev](https://github.com/tegnoorkaur08-dev)
